@@ -1,0 +1,15 @@
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\bin\Debug\net10.0\Microservicio.Clientes.DataManagement.deps.json
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\bin\Debug\net10.0\Microservicio.Clientes.DataManagement.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\bin\Debug\net10.0\Microservicio.Clientes.DataManagement.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.csproj.AssemblyReference.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.AssemblyInfoInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.AssemblyInfo.cs
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.csproj.CoreCompileInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microser.64F8B19E.Up2Date
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\refint\Microservicio.Clientes.DataManagement.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\Microservicio.Clientes.DataManagement.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.DataManagement\obj\Debug\net10.0\ref\Microservicio.Clientes.DataManagement.dll

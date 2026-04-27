@@ -1,0 +1,14 @@
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.deps.json
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.runtimeconfig.json
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.csproj.AssemblyReference.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.AssemblyInfoInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.AssemblyInfo.cs
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.csproj.CoreCompileInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\refint\Microservicio.Cliente.DatAccess.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\Microservicio.Cliente.DatAccess.genruntimeconfig.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Cliente.DatAccess\obj\Debug\net10.0\ref\Microservicio.Cliente.DatAccess.dll

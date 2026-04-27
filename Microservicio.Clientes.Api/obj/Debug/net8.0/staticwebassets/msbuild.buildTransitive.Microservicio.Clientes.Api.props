@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/Microservicio.Clientes.Api.props" />
+</Project>

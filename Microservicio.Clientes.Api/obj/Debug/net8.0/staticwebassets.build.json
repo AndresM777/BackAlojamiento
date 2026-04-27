@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "rzfA8nZVBgIdLwrZjnQ204fucmlZR0cgoWRmiO3keS4=",
+  "Source": "Microservicio.Clientes.Api",
+  "BasePath": "_content/Microservicio.Clientes.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

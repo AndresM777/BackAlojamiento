@@ -1,0 +1,17 @@
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Clientes.Business.deps.json
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Clientes.Business.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Clientes.Business.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Clientes.DataManagement.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Clientes.DataManagement.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\bin\Debug\net10.0\Microservicio.Cliente.DatAccess.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.csproj.AssemblyReference.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.AssemblyInfoInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.AssemblyInfo.cs
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.csproj.CoreCompileInputs.cache
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microser.BE22EA85.Up2Date
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\refint\Microservicio.Clientes.Business.dll
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\Microservicio.Clientes.Business.pdb
+C:\Users\Caro\Videos\Clientes\Microservicio.Clientes.Business\obj\Debug\net10.0\ref\Microservicio.Clientes.Business.dll

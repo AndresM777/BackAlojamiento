@@ -1,0 +1,9 @@
+.git
+.vs
+bin/
+obj/
+TestApi.ps1
+run_project.ps1
+setup_alojamientos.ps1
+frontend-reservas/
+DB_Scripts/

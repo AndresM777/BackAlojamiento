@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Microservicio.Cliente.DatAccess",
+    "\\Microservicio.Cliente.DatAccess\\bin",
+    "\\Microservicio.Cliente.DatAccess\\bin\\Debug",
+    "\\Microservicio.Cliente.DatAccess\\bin\\Release",
+    "\\Microservicio.Cliente.DatAccess\\obj",
+    "\\Microservicio.Cliente.DatAccess\\obj\\Debug",
+    "\\Microservicio.Cliente.DatAccess\\obj\\Release"
+  ],
+  "SelectedNode": "\\Microservicio.Cliente.DatAccess\\AuditoriaConfiguration.cs",
+  "PreviewInSolutionExplorer": false
+}
